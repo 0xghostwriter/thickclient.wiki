@@ -12,3 +12,5 @@ Findings:
 * Hardcoded API keys
 * Data that is proprietary to the company
 * Check for how data is transmitted over the wire. Is it readable in cleartext? Can you enumerate user accounts? Can you sniff passwords? Can you enumerate IP addresses/machine names on the network?
+
+https://blog.appsecco.com/breaking-bad-tearing-apart-a-thick-client-app-to-steal-data-7e44f8698b2a
