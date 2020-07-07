@@ -2,6 +2,7 @@
 * EchoMirage
 * NoPEProxy (Burp Extension)
 * Wireshark
+* http://split-code.com/strings2.html - search for sensitive strings in memory
 
 Findings:
 * Username Enumeration
