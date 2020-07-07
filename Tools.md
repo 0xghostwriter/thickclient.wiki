@@ -4,6 +4,7 @@
 * Wireshark
 * http://split-code.com/strings2.html - search for sensitive strings in memory
 * PowerView (Check permissions of user/group running the application if windows app) 
+* RegShot to monitor changes in memory
 
 Findings:
 * Username Enumeration
