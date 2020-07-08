@@ -24,3 +24,6 @@ Methodology: http://securitywarrior9.blogspot.com/search?q=thick+client
 Traffic Interception:
 1. Execute wireshark or EchoMirage and analyze the traffic going back and forth to the application. Identify any hosts that the application communicates with. 
 2. Once you've identified all hosts that the application communicates with, you can use Burp Suite's NoPE Proxy or EchoMirage to intercept and modify requests going to that host. 
+
+Using socat to forward requests from a local port to destination:
+`socat TCP-LISTEN:55505,fork TCP:10.19.55.156:55505`
