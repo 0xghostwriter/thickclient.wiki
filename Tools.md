@@ -28,3 +28,5 @@ Traffic Interception:
 
 Using socat to forward requests from a local port to destination:
 `socat TCP-LISTEN:55505,fork TCP:10.19.55.156:55505`
+
+You can also use Burp Suite to create a listener on the port which the application intends to send data to (ex: 4514). Create a burp suite listener for burp on port 4514, and you can also configure your listener on burp to forward traffic to redirect to actual application client (See Burp's "Request Handling" tab when creating a new proxy listener). 
