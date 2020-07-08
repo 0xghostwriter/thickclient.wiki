@@ -15,3 +15,12 @@ Findings:
 * Check for how data is transmitted over the wire. Is it readable in cleartext? Can you enumerate user accounts? Can you sniff passwords? Can you enumerate IP addresses/machine names on the network?
 
 https://blog.appsecco.com/breaking-bad-tearing-apart-a-thick-client-app-to-steal-data-7e44f8698b2a
+
+Methodology: http://securitywarrior9.blogspot.com/search?q=thick+client
+·         Dynamic Testing ( fuzzing, traffic interception, injections)
+·         System Testing ( checking for logs, data files, registry keys, process threads)
+·         Static Testing ( reverse engineering, binary analysis )
+
+Traffic Interception:
+1. Execute wireshark or EchoMirage and analyze the traffic going back and forth to the application. Identify any hosts that the application communicates with. 
+2. Once you've identified all hosts that the application communicates with, you can use Burp Suite's NoPE Proxy or EchoMirage to intercept and modify requests going to that host. 
