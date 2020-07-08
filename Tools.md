@@ -1,4 +1,4 @@
-* Memoryze - Grep Sensitive Strings
+* Memoryze/Procdump.exe - Grep Sensitive Strings
 * EchoMirage
 * NoPEProxy (Burp Extension)
 * Wireshark
@@ -6,6 +6,8 @@
 * PowerView (Check permissions of user/group running the application if windows app) 
 * RegShot to monitor changes in Registry
 * ILSpy to decompile .NET source code
+* Microsoft SysInternals Suite https://docs.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite (Process Explorer and Strings.exe)
+
 
 Findings:
 * Username Enumeration
@@ -21,6 +23,8 @@ Methodology: http://securitywarrior9.blogspot.com/search?q=thick+client
 * System Testing ( checking for logs, data files, registry keys, process threads)
 * Static Testing ( reverse engineering, binary analysis )
 
+
+==================
 Traffic Interception:
 1. Execute wireshark or EchoMirage and analyze the traffic going back and forth to the application. Identify any hosts that the application communicates with. 
 2. Once you've identified all hosts that the application communicates with, you can use Burp Suite's NoPE Proxy or EchoMirage to intercept and modify requests going to that host. 
@@ -32,3 +36,12 @@ Using socat to forward requests from a local port to destination:
 You can also use Burp Suite to create a listener on the port which the application intends to send data to (ex: 4514). Create a burp suite listener for burp on port 4514, and you can also configure your listener on burp to forward traffic to redirect to actual application client (See Burp's "Request Handling" tab when creating a new proxy listener). 
 
 Don't forget to enable burp's "Invisible Proxying" option. Which will have burp emulate a webserver as opposed to a traditional proxy. https://portswigger.net/support/using-burp-suites-invisible-proxy-settings-to-test-a-non-proxy-aware-thick-client-application
+
+===============================
+System Testing:
+Check memory level protections, this can be done with process explorer
+Check strings within the program. You can find usernames and sensitive data. This can be done with strings.exe from process explorer. `strings.exe targetprogram.exe > output.txt` This will check if there are sensitive strings that are visible during compilation. 
+Check the installation folder and look through the configuration files of the program
+Check the file permissions of the folder where the application is installed. If write access is allowed, then may be vulnerable to DLL hijacking
+Perform a memory inspection to find any sensitive strings in memory. This can be done with Memoryze and ProcDump.exe
+Decompile the application and inspect the application's source code. 
