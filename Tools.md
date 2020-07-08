@@ -39,9 +39,9 @@ Don't forget to enable burp's "Invisible Proxying" option. Which will have burp 
 
 ===============================
 System Testing:
-Check memory level protections, this can be done with process explorer
-Check strings within the program. You can find usernames and sensitive data. This can be done with strings.exe from process explorer. `strings.exe targetprogram.exe > output.txt` This will check if there are sensitive strings that are visible during compilation. 
-Check the installation folder and look through the configuration files of the program
-Check the file permissions of the folder where the application is installed. If write access is allowed, then may be vulnerable to DLL hijacking
-Perform a memory inspection to find any sensitive strings in memory. This can be done with Memoryze and ProcDump.exe
-Decompile the application and inspect the application's source code. 
+* Check memory level protections, this can be done with process explorer
+* Check strings within the program. You can find usernames and sensitive data. This can be done with strings.exe from process explorer. `strings.exe targetprogram.exe > output.txt` This will check if there are sensitive strings that are visible during compilation. 
+* Check the installation folder and look through the configuration files of the program
+* Check the file permissions of the folder where the application is installed. If write access is allowed, then may be vulnerable to DLL hijacking
+* Perform a memory inspection to find any sensitive strings in memory. This can be done with Memoryze and ProcDump.exe
+* Decompile the application and inspect the application's source code. 
