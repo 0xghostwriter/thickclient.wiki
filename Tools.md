@@ -1,4 +1,4 @@
-* Memoryze/Procdump.exe - Grep Sensitive Strings
+* Memoryze/WinHex - Grep Sensitive Strings
 * EchoMirage
 * NoPEProxy (Burp Extension)
 * Wireshark
@@ -7,7 +7,7 @@
 * RegShot to monitor changes in Registry
 * ILSpy to decompile .NET source code
 * Microsoft SysInternals Suite https://docs.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite (Process Explorer and Strings.exe)
-* WinHex
+
 
 Findings:
 * Username Enumeration
