@@ -17,9 +17,9 @@ Findings:
 https://blog.appsecco.com/breaking-bad-tearing-apart-a-thick-client-app-to-steal-data-7e44f8698b2a
 
 Methodology: http://securitywarrior9.blogspot.com/search?q=thick+client
-·         Dynamic Testing ( fuzzing, traffic interception, injections)
-·         System Testing ( checking for logs, data files, registry keys, process threads)
-·         Static Testing ( reverse engineering, binary analysis )
+* Dynamic Testing ( fuzzing, traffic interception, injections)
+* System Testing ( checking for logs, data files, registry keys, process threads)
+* Static Testing ( reverse engineering, binary analysis )
 
 Traffic Interception:
 1. Execute wireshark or EchoMirage and analyze the traffic going back and forth to the application. Identify any hosts that the application communicates with. 
