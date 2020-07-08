@@ -25,6 +25,7 @@ Methodology: http://securitywarrior9.blogspot.com/search?q=thick+client
 
 
 ==================
+
 Traffic Interception:
 1. Execute wireshark or EchoMirage and analyze the traffic going back and forth to the application. Identify any hosts that the application communicates with. 
 2. Once you've identified all hosts that the application communicates with, you can use Burp Suite's NoPE Proxy or EchoMirage to intercept and modify requests going to that host. 
@@ -38,6 +39,7 @@ You can also use Burp Suite to create a listener on the port which the applicati
 Don't forget to enable burp's "Invisible Proxying" option. Which will have burp emulate a webserver as opposed to a traditional proxy. https://portswigger.net/support/using-burp-suites-invisible-proxy-settings-to-test-a-non-proxy-aware-thick-client-application
 
 ===============================
+
 System Testing:
 * Check memory level protections, this can be done with process explorer
 * Check strings within the program. You can find usernames and sensitive data. This can be done with strings.exe from process explorer. `strings.exe targetprogram.exe > output.txt` This will check if there are sensitive strings that are visible during compilation. 
