@@ -9,7 +9,7 @@ https://github.com/0xghostwriter/WinTools
 * RegShot to monitor changes in Registry
 * ILSpy to decompile .NET source code https://github.com/icsharpcode/ILSpy
 * Microsoft SysInternals Suite https://docs.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite (Process Explorer and Strings.exe)
-* Visual Code Review https://sourceforge.net/projects/visualcodegrepp/
+* Visual Code Grepper https://github.com/nccgroup/VCG
 
 Findings:
 * Username Enumeration
