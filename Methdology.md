@@ -22,13 +22,27 @@ You can also use Burp Suite to create a listener on the port which the applicati
 
 Don't forget to enable burp's "Invisible Proxying" option. Which will have burp emulate a webserver as opposed to a traditional proxy. https://portswigger.net/support/using-burp-suites-invisible-proxy-settings-to-test-a-non-proxy-aware-thick-client-application
 
+Traffic Interception Findings:
+-If traffic is communicated over cleartext, that is a finding. You may be able to perform MitM
+-Perform basic injection attacks, similar to OWASP top 10. 
+
+
 ===================================
 
 System Testing:
 * After browsing the application, compare your initial registry snapshot with your current registry  snapshot. See if any registry keys changed. 
-* Check memory level protections, this can be done with process explorer
+* Check memory level protections, this can be done with process explorer (Right click program > Properties > Image > DEP, ASLR, Control Flow fields. http://securitywarrior9.blogspot.com/2017/08/memory-forensics-static-testing-and.html
 * Check strings within the program. You can find usernames and sensitive data. This can be done with strings.exe from process explorer. `strings.exe targetprogram.exe > output.txt` This will check if there are sensitive strings that are visible during compilation. 
 * Check the installation folder and look through the configuration files of the program
 * Check the file permissions of the folder where the application is installed. If write access is allowed, then may be vulnerable to DLL hijacking
 * Perform a memory inspection to find any sensitive strings in memory. This can be done with Memoryze (or WinHex). Use Memoryze to take an image of memory. Then use SysInternals strings.exe to find sensitive strings in memory. This technique can also be done with process hacker (process hacker > right click process > properties > memory > strings)
 * Decompile the application and inspect the application's source code. 
+
+System Testing Findings:
+-Sensitive data in the registry
+-Weak memory protections
+-Sensitive data in memory  (usernames, passwords, encrypted data, customer data)
+-Sensitive data discovered in configuration files. 
+-If installation folder of application is writeable, possible DLL hijacking
+-Always test the installation process of the application. How is it installed? If through SMB share, check the SMB share's permissions. Can you overwrite the installation file? Can you gather sensitive files by traversing the SMB share? 
+-Sensitive data/credentials discovered in application's source code. 
