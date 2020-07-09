@@ -1,7 +1,7 @@
 https://resources.infosecinstitute.com/practical-thick-client-application-penetration-testing-using-damn-vulnerable-thick-client-app-part-1/#article
 
 Initial Recon:
-
+* IMPORTANT: before starting anything, use regshot to take a snapshot of the registry 
 * Determine what architecture the app is built under. Is it .NET or Java? - This helps determine what decompiler you could use to reverse the application. 
 * Determine what hosts that the thick client application communicates with. This can be done with Wireshark or TCPView from Sysinternals. 
 * Determine what files and registry keys that the application is reading and writing to. This can be done with process monitor from sysinternals suite.
@@ -25,10 +25,10 @@ Don't forget to enable burp's "Invisible Proxying" option. Which will have burp 
 ===================================
 
 System Testing:
-
+* After browsing the application, compare your initial registry snapshot with your current registry  snapshot. See if any registry keys changed. 
 * Check memory level protections, this can be done with process explorer
 * Check strings within the program. You can find usernames and sensitive data. This can be done with strings.exe from process explorer. `strings.exe targetprogram.exe > output.txt` This will check if there are sensitive strings that are visible during compilation. 
 * Check the installation folder and look through the configuration files of the program
 * Check the file permissions of the folder where the application is installed. If write access is allowed, then may be vulnerable to DLL hijacking
-* Perform a memory inspection to find any sensitive strings in memory. This can be done with Memoryze (or WinHex). Use Memoryze to take an image of memory. Then use SysInternals strings.exe to find sensitive strings in memory
+* Perform a memory inspection to find any sensitive strings in memory. This can be done with Memoryze (or WinHex). Use Memoryze to take an image of memory. Then use SysInternals strings.exe to find sensitive strings in memory. This technique can also be done with process hacker (process hacker > right click process > properties > memory > strings)
 * Decompile the application and inspect the application's source code. 
