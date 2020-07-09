@@ -46,6 +46,6 @@ System Testing:
 * Check memory level protections, this can be done with process explorer
 * Check strings within the program. You can find usernames and sensitive data. This can be done with strings.exe from process explorer. `strings.exe targetprogram.exe > output.txt` This will check if there are sensitive strings that are visible during compilation. 
 * Check the installation folder and look through the configuration files of the program
-* Check the file permissions of the folder where the application is installed. If write access is allowed, then may be vulnerable to DLL hijacking
+* Use process monitor to check for any DLLs loaded by the target application. Then check the file permissions of the folder where the application is installed. If write access is allowed, then may be vulnerable to DLL hijacking
 * Perform a memory inspection to find any sensitive strings in memory. This can be done with Memoryze (or WinHex). Use Memoryze to take an image of memory. Then use SysInternals strings.exe to find sensitive strings in memory
 * Decompile the application and inspect the application's source code. 
