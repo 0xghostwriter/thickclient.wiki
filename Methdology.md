@@ -23,8 +23,8 @@ You can also use Burp Suite to create a listener on the port which the applicati
 Don't forget to enable burp's "Invisible Proxying" option. Which will have burp emulate a webserver as opposed to a traditional proxy. https://portswigger.net/support/using-burp-suites-invisible-proxy-settings-to-test-a-non-proxy-aware-thick-client-application
 
 Traffic Interception Findings:
--If traffic is communicated over cleartext, that is a finding. You may be able to perform MitM
--Perform basic injection attacks, similar to OWASP top 10. 
+* If traffic is communicated over cleartext, that is a finding. You may be able to perform MitM
+* Perform basic injection attacks, similar to OWASP top 10. 
 
 
 ===================================
@@ -39,10 +39,10 @@ System Testing:
 * Decompile the application and inspect the application's source code. 
 
 System Testing Findings:
--Sensitive data in the registry
--Weak memory protections
--Sensitive data in memory  (usernames, passwords, encrypted data, customer data)
--Sensitive data discovered in configuration files. 
--If installation folder of application is writeable, possible DLL hijacking
--Always test the installation process of the application. How is it installed? If through SMB share, check the SMB share's permissions. Can you overwrite the installation file? Can you gather sensitive files by traversing the SMB share? 
--Sensitive data/credentials discovered in application's source code. 
+* Sensitive data in the registry
+* Weak memory protections
+* Sensitive data in memory  (usernames, passwords, encrypted data, customer data)
+* Sensitive data discovered in configuration files. 
+* If installation folder of application is writeable, possible DLL hijacking
+* Always test the installation process of the application. How is it installed? If through SMB share, check the SMB share's permissions. Can you overwrite the installation file? Can you gather sensitive files by traversing the SMB share? 
+* Sensitive data/credentials discovered in application's source code. 
