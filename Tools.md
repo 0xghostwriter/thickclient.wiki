@@ -7,7 +7,7 @@ https://github.com/0xghostwriter/WinTools
 * http://split-code.com/strings2.html - search for sensitive strings in memory
 * PowerView (Check permissions of user/group running the application if windows app) 
 * RegShot to monitor changes in Registry
-* ILSpy to decompile .NET source code
+* ILSpy to decompile .NET source code https://github.com/icsharpcode/ILSpy
 * Microsoft SysInternals Suite https://docs.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite (Process Explorer and Strings.exe)
 
 
