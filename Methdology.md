@@ -2,10 +2,10 @@ https://resources.infosecinstitute.com/practical-thick-client-application-penetr
 
 Initial Recon:
 
--Determine what architecture the app is built under. Is it .NET or Java? - This helps determine what decompiler you could use to reverse the application. 
--Determine what hosts that the thick client application communicates with. This can be done with Wireshark or TCPView from Sysinternals. 
--Determine what files and registry keys that the application is reading and writing to. This can be done with process monitor from sysinternals suite.
--Search through the application's installation folder for configuration files and settings. This can reveal credentials, application configuration files, xml files, etc. 
+* Determine what architecture the app is built under. Is it .NET or Java? - This helps determine what decompiler you could use to reverse the application. 
+* Determine what hosts that the thick client application communicates with. This can be done with Wireshark or TCPView from Sysinternals. 
+* Determine what files and registry keys that the application is reading and writing to. This can be done with process monitor from sysinternals suite.
+* Search through the application's installation folder for configuration files and settings. This can reveal credentials, application configuration files, xml files, etc. 
 
 =================================
 
