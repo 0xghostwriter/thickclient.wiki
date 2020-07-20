@@ -10,6 +10,7 @@ Initial Recon:
 =================================
 
 Intecepting Traffic:
+http://securitywarrior9.blogspot.com/2017/08/traffic-analysis-for-thick-client.html
 1. Execute wireshark or EchoMirage and analyze the traffic going back and forth to the application. Identify any hosts that the application communicates with. 
 2. Once you've identified all hosts that the application communicates with, you can use Burp Suite's NoPE Proxy or EchoMirage to intercept and modify requests going to that host. 
 3. Once you've identified the URL (thickclient.target.com) that the application communicates with, set that host in your `C:\Windows\System32\drivers\etc\hosts` file like so: `127.0.0.1 thickclient.target.com`. Now any requests going to thickclient.target.com will be redirect to your localhost machine. 
