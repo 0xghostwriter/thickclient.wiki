@@ -26,3 +26,5 @@ Methodology: http://securitywarrior9.blogspot.com/search?q=thick+client
 * Static Testing ( reverse engineering, binary analysis )
 
 
+Listen on port 55505, forward to 55505 on another host with socat
+`socat TCP-LISTEN:55505,fork TCP:10.19.55.156:55505`
