@@ -1,3 +1,7 @@
+Thick client testing methodology:
+https://github.com/0xghostwriter/RaKKeN/blob/master/Index/Thick_Client.md
+
+
 
 https://github.com/0xghostwriter/WinTools
 * Memoryze/WinHex - Grep Sensitive Strings
